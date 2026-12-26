@@ -1,4 +1,12 @@
-# dotdot-grafana
+<p align="center">
+  <img src="dotdot_grafana.jpeg" alt="dotdot-grafana logo" width="320">
+</p>
+
+<h1 align="center">dotdot-grafana</h1>
+
+<p align="center">
+  Grafana CVE-2021-43798 directory traversal testing tool
+</p>
 
 ### A directory traversal check for Grafana 8.x
 
